@@ -37,6 +37,7 @@ body {
     background-color: aliceblue;
     max-width: 600px;
     margin: auto;
+    flex-direction: row-reverse;
 }
 
 .main {
